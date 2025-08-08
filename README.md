@@ -1,0 +1,2 @@
+# google-forms-chatwork-notifier
+Googleフォームの問い合わせを自動でChatWorkに通知し、スプレッドシートで管理するシステム
