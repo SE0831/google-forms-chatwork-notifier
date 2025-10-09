@@ -118,12 +118,6 @@ function sendToSlack(data, inquiryId, priority) {
 const customKeywords = ['カスタム1', 'カスタム2'];
 ```
 
-## 📈 実績データ
-
-- **処理件数**: 月間200件以上の問い合わせを自動処理
-- **稼働率**: 99.9%（2024年実績）
-- **エラー率**: 0.1%未満
-
 ## 🤝 貢献
 
 改善提案やバグ報告は[Issues](https://github.com/SE0831/google-forms-chatwork-notifier/issues)までお願いします。
